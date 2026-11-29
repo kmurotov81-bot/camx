@@ -1,2 +1,0 @@
-# camx
-camera
